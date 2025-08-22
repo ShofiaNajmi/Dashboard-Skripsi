@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gambaran Umum</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: rgba(12, 43, 70, 0.9);
+      color: white;
+    }
+
+    body {
+      margin-top: 60px;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: white;
+      color: rgba(12, 43, 70, 0.9);
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 0.75rem 1rem;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: rgba(12, 43, 70, 0.9);
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 16px;
+      border-radius: 4px;
+      transition: background-color 0.3s;
+    }
+
+    nav a:hover {
+      background-color: rgba(12, 43, 70, 0.9);
+      color: white;
+    }
+
+    nav a.active {
+      background-color: rgba(12, 43, 70, 0.9);
+      color: white;
+    }
+
+    .container {
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    .subjudul {
+      margin-top: 3rem;
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+      color: #aad4ff;
+      border-left: 5px solid #aad4ff;
+      padding-left: 0.75rem;
+    }
+
+    .grid-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+
+    .item {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.2s;
+      color: black;
+    }
+
+    .item:hover {
+      transform: scale(1.02);
+    }
+
+    .item img {
+      width: 100%;
+      height: auto;
+      object-fit: contain; /* biar gambar utuh */
+      background-color: #f0f0f0; /* warna latar jika ada ruang kosong */
+    }
+
+    .item .text {
+      padding: 1rem;
+    }
+
+    .item .text p {
+      text-align: justify;
+    }
+
+    @media (max-width: 768px) {
+      .grid-row {
+        grid-template-columns: 1fr;
+      }
+
+      .subjudul {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="gambaran.html" class="active" >Gambaran Umum</a>
+    <a href="prediksi.html">Prediksi</a>
+  </nav>
+
+  <div class="container">
+    <h1>Gambaran Umum</h1>
+    <p style="text-align: center; margin-bottom: 2rem;">
+      Halaman ini memberikan deskripsi umum mengenai penjelasan masing-masing indikator pembentuk IKLH, yang dikelompokkan menjadi tiga komponen utama.
+    </p>
+
+    <h2 class="subjudul">Kualitas Air</h2>
+    <div class="grid-row">
+      <div class="item">
+        <img src="images/NDWI.png" alt="NDWI" />
+        <div class="text">
+          <h3>NDWI</h3>
+          <p>Terlihat pada gambar menunjukkan Kota Tegal, Kota Surakarta, dan Kota Pekalongan memiliki nilai NDWI yang cenderung tinggi. Sedangkan Kabupaten Blora, Kabupaten Sragen, dan Kabupaten Wonogiri memiliki nilai NDWI yang cenderung rendah. Selanjutnya, menurut lokasi geografis, wilayah barat Jawa Tengah cenderung memiliki nilai NDWI yang lebih tinggi daripada wilayah sebelah timur.</p>
+        </div>
+      </div>
+      <div class="item">
+        <img src="images/NDCI.png" alt="NDCI" />
+        <div class="text">
+          <h3>NDCI</h3>
+          <p>Terlihat bahwa Kabupaten Semarang memiliki nilai NDCI yang paling tinggi. Sedangkan Kota Tegal, Kota Surakarta, dan Kota Pekalongan yang merupakan wilayah perkotaan memiliki nilai NDCI lebih rendah. Kemudian jika dilihat berdasarkan lokasi, wilayah timur Jawa Tengah cenderung memiliki nilai NDCI yang lebih tinggi dibandingkan wilayah sebelah barat.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="subjudul">Kualitas Udara</h2>
+    <div class="grid-row">
+      <div class="item">
+        <img src="images/SO2.png" alt="SO2" />
+        <div class="text">
+          <h3>SO2</h3>
+          <p>Terlihat bahwa Kota Salatiga, Kabupaten Klaten, dan Kabupaten Temanggung memiliki nilai SO2 yang cenderung tinggi. Sedangkan Kabupaten Pekalongan, Kabupaten Banjarnegara, dan Kabupaten Purbalingga memiliki nilai SO2 yang cenderung rendah. Namun nilai SO2 Kabupaten/Kota tidak memiliki perbedaan yang besar. Selanjutnya, berdasarkan dari lokasinya, terlihat wilayah tengah sebelah selatan Jawa Tengah mempunyai nilai SO2 lebih tinggi dari wilayah lain.</p>
+        </div>
+      </div>
+      <div class="item">
+        <img src="images/NO2.png" alt="NO2" />
+        <div class="text">
+          <h3>NO2</h3>
+          <p>Terlihat bahwa Kabupaten Wonosobo, Kabupaten Banjarnegara, dan Kabupaten Purworejo cenderung memiliki nilai NO2  yang rendah. Namun nilai NO2 Kabupaten/Kota tidak memiliki perbedaan yang besar. Kota Semarang, Kabupaten Jepara, dan Kota Surakarta. Kemudian, jika dilihat dari lokasinya, wilayah utara Jawa Tengah cenderung memiliki nilai NO2 yang lebih tinggi dibandingkan wilayah selatan.</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="subjudul">Kualitas Tutupan Lahan</h2>
+    <div class="grid-row">
+      <div class="item">
+        <img src="images/NDVI.png" alt="NDVI" />
+        <div class="text">
+          <h3>NDVI</h3>
+          <p>Terlihat bahwa Kota Tegal, Kota Surakarta, dan Kota Pekalongan yang merupakan wilayah padat bangunan cenderung memiliki nilai NDVI lebih rendah. Sedangkan Kabupaten Semarang, Kabupaten Sragen, dan Kabupaten Boyolali memiliki nilai NDVI yang cenderung tinggi. Selanjutnya, berdasarkan dari lokasinya, terlihat wilayah timur Jawa Tengah mempunyai nilai NDVI yang cenderung lebih tinggi dari wilayah lainnya.</p>
+        </div>
+      </div>
+      <div class="item">
+        <img src="images/NDBI.png" alt="NDBI" />
+        <div class="text">
+          <h3>NDBI</h3>
+          <p>Terlihat pada Kota Surakarta yang memiliki nilai NDBI tertinggi diikuti oleh Kota Tegal dan Kota Pekalongan. Sementara itu, Kabupaten Batang dan Kabupaten Purworejo memiliki nilai NDBI yang cenderung rendah. Selanjutnya, berdasarkan dari lokasinya, terlihat wilayah timur Jawa Tengah mempunyai nilai NDWI yang cenderung lebih tinggi dari wilayah lainnya.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

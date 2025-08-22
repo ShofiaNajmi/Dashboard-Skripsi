@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beranda</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: rgba(12, 43, 70, 0.9);
+      color: white;
+    }
+
+    body {
+      margin-top: 60px;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: white;
+      color: rgba(12, 43, 70, 0.9);
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 0.75rem 1rem;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: rgba(12, 43, 70, 0.9);
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 16px;
+      border-radius: 4px;
+      transition: background-color 0.3s;
+    }
+
+    nav a:hover {
+      background-color: rgba(12, 43, 70, 0.9);
+      color: white;
+    }
+
+    nav a.active {
+      background-color: rgba(12, 43, 70, 0.9);
+      color: white;
+    }
+
+    .container {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      text-align: justify;
+      line-height: 1.7;
+      margin-bottom: 1.2rem;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+    }
+
+    ul li {
+      margin-bottom: 0.8rem;
+      line-height: 1.7;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="active">Beranda</a>
+    <a href="gambaran.html">Gambaran Umum</a>
+    <a href="prediksi.html">Prediksi</a>
+  </nav>
+  <main>
+    <div class="container">
+      <h1>Prediksi Indeks Kualitas Lingkungan Hidup (IKLH)</h1>
+      <p>
+        Dashboard ini dikembangkan untuk menyajikan informasi mengenai <strong>prediksi Indeks Kualitas Lingkungan Hidup (IKLH)</strong> pada tingkat kabupaten/kota di Provinsi Jawa Tengah. IKLH merupakan ukuran komposit yang menggambarkan kondisi lingkungan secara keseluruhan melalui penggabungan berbagai indikator yang relevan.
+      </p>
+      <p>
+        Pada halaman ini, pengguna dapat mengakses hasil prediksi IKLH yang dihasilkan melalui analisis data citra satelit dan metode pemodelan statistik spasial. Informasi yang ditampilkan dapat membantu dalam <em>memantau tren kualitas lingkungan</em>, <em>mengevaluasi efektivitas kebijakan</em>, serta <em>merencanakan strategi perbaikan lingkungan</em> secara tepat sasaran.
+      </p>
+      <p>
+        Selain halaman ini, tersedia pula menu <strong>Gambaran Umum</strong> yang berisi penjelasan masing-masing indikator pembentuk IKLH, yang dikelompokkan menjadi tiga komponen utama:
+      </p>
+      <ul>
+        <li><strong>Kualitas Air</strong> (NDWI, NDCI) – menggambarkan kondisi badan air dan tingkat kesuburan perairan.</li>
+        <li><strong>Kualitas Udara</strong> (SO₂, NO₂) – merepresentasikan tingkat pencemaran udara yang dapat mempengaruhi kesehatan dan ekosistem.</li>
+        <li><strong>Kualitas Tutupan Lahan</strong> (NDVI, NDBI) – menunjukkan tingkat vegetasi dan kepadatan bangunan di suatu wilayah.</li>
+      </ul>
+      <p>
+        Dengan adanya dashboard ini, diharapkan para pemangku kepentingan, peneliti, maupun masyarakat umum dapat memperoleh gambaran yang lebih jelas mengenai kondisi lingkungan di Jawa Tengah serta potensi perubahan di masa mendatang.
+      </p>
+    </div>
+  </main>
+</body>
+</html>
